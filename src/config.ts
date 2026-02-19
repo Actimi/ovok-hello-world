@@ -7,7 +7,7 @@ export interface MedplumAppConfig {
 }
 
 const config: MedplumAppConfig = {
-  baseUrl: import.meta.env?.MEDPLUM_BASE_URL,
+  baseUrl: import.meta.env?.VITE_OVOK_BASE_URL || 'https://api.ovok.com',
   googleClientId: import.meta.env?.GOOGLE_CLIENT_ID,
   clientId: import.meta.env?.MEDPLUM_CLIENT_ID,
 };

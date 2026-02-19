@@ -2,19 +2,13 @@
 // SPDX-License-Identifier: Apache-2.0
 import { MantineProvider, createTheme } from '@mantine/core';
 import '@mantine/core/styles.css';
-import { MedplumClient } from '@medplum/core';
 import { MedplumProvider } from '@medplum/react';
 import '@medplum/react/styles.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router';
 import { App } from './App';
-import { getConfig } from './config';
-
-const medplum = new MedplumClient({
-  onUnauthenticated: () => (window.location.href = '/'),
-  baseUrl: getConfig().baseUrl,
-});
+import { medplum } from './utils/medplumClient';
 
 const theme = createTheme({
   headings: {
