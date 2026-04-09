@@ -22,7 +22,7 @@
     "@medplum/core": "5.0.14",
     "@medplum/eslint-config": "5.0.14",
     "@medplum/fhirtypes": "5.0.14",
-    "@medplum/react": "5.0.14",
+    "@medplum/react": "5.1.7",
     "@tabler/icons-react": "3.36.1",
     "@types/node": "22.19.7",
     "@types/react": "19.2.10",
