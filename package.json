@@ -20,7 +20,7 @@
     "@mantine/hooks": "8.3.13",
     "@mantine/notifications": "8.3.13",
     "@medplum/core": "5.0.14",
-    "@medplum/eslint-config": "5.0.14",
+    "@medplum/eslint-config": "5.1.8",
     "@medplum/fhirtypes": "5.0.14",
     "@medplum/react": "5.0.14",
     "@tabler/icons-react": "3.36.1",
